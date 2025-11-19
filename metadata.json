@@ -1,0 +1,5 @@
+{
+  "name": "Latent Insight Extractor",
+  "description": "An AI-powered tool to extract structured meta-research insights from research texts, identifying unrealized directions, missing experiments, hidden assumptions, and speculative frontiers.",
+  "requestFramePermissions": []
+}
